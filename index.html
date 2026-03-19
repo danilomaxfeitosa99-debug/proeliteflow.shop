@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J.A. Refeições | Sabor e Tradição em Cada Prato</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header id="header">
+        <div class="container">
+            <div class="logo">
+                <a href="https://google.com">J.A. <span>Refeições</span></a>
+            </div>
+            <nav id="nav">
+                <button id="btn-mobile" aria-label="Abrir Menu" aria-haspopup="true" aria-controls="menu" aria-expanded="false">
+                    <span id="hamburger"></span>
+                </button>
+                <ul id="menu" role="menu">
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#cardapio">Cardápio</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>O Sabor Caseiro que Você Já Conhece.</h1>
+                <p>A J.A. Refeições LTDA traz o melhor da culinária tradicional para o seu dia a dia em São Paulo. Comida feita com carinho, tempero de verdade e ingredientes frescos.</p>
+                <div class="hero-btns">
+                    <a href="https://google.com" class="btn btn-primary">Ver Cardápio do Dia</a>
+                    <a href="https://google.com" class="btn btn-outline">Fazer Pedido</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-img">
+                    <a href="https://google.com">
+                        <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Cozinha J.A. Refeições">
+                    </a>
+                </div>
+                <div class="about-text">
+                    <h2>Tradição e Qualidade</h2>
+                    <p>Localizada no coração de São Paulo, SP, a J.A. Refeições LTDA é referência em alimentação de qualidade com aquele toque caseiro que todo mundo ama.</p>
+                    <p>Nossa missão é oferecer refeições nutritivas e saborosas, mantendo o padrão de higiene e seleção rigorosa de fornecedores, para que você tenha sempre o melhor na sua mesa.</p>
+                    <div class="features">
+                        <div class="feature-item">
+                            <strong>Tempero Caseiro</strong>
+                            <p>Sabor autêntico e natural.</p>
+                        </div>
+                        <div class="feature-item">
+                            <strong>Entrega Rápida</strong>
+                            <p>Sua refeição sempre quente.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cardapio" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nossas Opções</h2>
+                <p>Variedade e sabor para todos os dias da semana.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="icon">🍱</div>
+                    <h3>Marmitex Executiva</h3>
+                    <p>A combinação perfeita de proteínas, carboidratos e saladas frescas.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon">🥗</div>
+                    <h3>Opções Saudáveis</h3>
+                    <p>Pratos leves e nutritivos para quem busca equilíbrio na dieta.</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon">🍲</div>
+                    <h3>Pratos Típicos</h3>
+                    <p>As melhores receitas da culinária brasileira em edições especiais.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2>Peça Agora</h2>
+                    <p>Estamos prontos para levar o melhor sabor até você.</p>
+                    <div class="info-list">
+                        <div class="info-item">
+                            <strong>Razão Social:</strong>
+                            <p>J.A. Refeições LTDA</p>
+                        </div>
+                        <div class="info-item">
+                            <strong>CNPJ:</strong>
+                            <p>64.863.250/0001-38</p>
+                        </div>
+                        <div class="info-item">
+                            <strong>Localização:</strong>
+                            <p>São Paulo, SP</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <form id="contact-form" onsubmit="return false;">
+                        <div class="form-group">
+                            <input type="text" placeholder="Seu Nome" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Seu Telefone" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Qual o seu pedido?" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar Pedido</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 J.A. Refeições. O sabor da tradição.</p>
+                <div class="footer-links">
+                    <a href="https://google.com">Privacidade</a>
+                    <a href="https://google.com">Termos</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
